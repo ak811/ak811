@@ -10,7 +10,7 @@ Hi, my name is Ali Rahimian, and these are some highlights from my CV:
 - B.S. in Computer Software Engineering at Yazd University (ranked 1st for three consecutive years)
 - Multiple contest awards (ICPC Tehran Regional HM, 2nd JCAL, 3rd Sharif Fintech, 4th Obfuscated C)
   
-**Email:** [akhalegh@charlotte.edu](mailto:akhalegh@charlotte.edu) · **LinkedIn:** [alikrahimian](https://www.linkedin.com/in/alikrahimian) · **Portfolio:** [alikrahimian.com](http://alikrahimian.com/) · **Scholar:** [Ali Rahimian](https://scholar.google.com/citations?user=MIelP8kAAAAJ&hl=en)
+**Email:** [akhalegh@charlotte.edu](mailto:akhalegh@charlotte.edu) · **LinkedIn:** [alikrahimian](https://www.linkedin.com/in/alikrahimian) · **Portfolio:** [alikrahimian.com](https://alikrahimian.com/) · **Scholar:** [Ali Rahimian](https://scholar.google.com/citations?user=MIelP8kAAAAJ&hl=en)
 
 ### Selected open source
 
