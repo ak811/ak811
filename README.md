@@ -7,7 +7,7 @@ Hi, my name is Ali Rahimian, and these are some highlights from my CV:
 - Lots of teaching and mentoring experience (as a teaching assistant, ESL instructor, and mentor)
 - Former ML Engineer/Researcher at Charlotte Machine Learning Lab (under Dr. Christian Kümmerle)
 - M.S. in Computer Science at UNC Charlotte (thesis on diverse multi-head sparse attention)
-- B.S. in Computer Software Engineering at Yazd University (ranked 1st for three consecutive years)
+- B.S. in Computer Engineering at Yazd University (ranked 1st for three consecutive years)
 - Multiple contest awards (ICPC Tehran Regional HM, 2nd JCAL, 3rd Sharif Fintech, 4th Obfuscated C)
   
 **Email:** [akhalegh@charlotte.edu](mailto:akhalegh@charlotte.edu) · **LinkedIn:** [alikrahimian](https://www.linkedin.com/in/alikrahimian) · **Portfolio:** [alikrahimian.com](https://alikrahimian.com/) · **Scholar:** [Ali Rahimian](https://scholar.google.com/citations?user=MIelP8kAAAAJ&hl=en)
