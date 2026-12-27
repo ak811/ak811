@@ -1,5 +1,6 @@
 Hi, my name is Ali Rahimian, and these are some highlights from my CV:
 
+- Product Engineer at [Partly](https://www.partly.com/), building toward a world where anyone can repair anything
 - Lead developer of [Fibottention](https://github.com/Charlotte-CharMLab/Fibottention), $O(N \log N)$ sparse attention for images, video, and robotics
 - Co-developer of [TruthLens](https://icml.cc/virtual/2025/51033) (ICML 2025), a training-free deepfake detection framework built on VLMs
 - More than 8 years of experience (as ML researcher, software engineer, data engineer, and founder)
